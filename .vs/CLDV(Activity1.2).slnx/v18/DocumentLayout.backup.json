@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|c:\\users\\emeris\\source\\repos\\cldv(activity1.2)\\cldv(activity1.2)\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|solutionrelative:cldv(activity1.2)\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|c:\\users\\emeris\\source\\repos\\cldv(activity1.2)\\cldv(activity1.2)\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|solutionrelative:cldv(activity1.2)\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|c:\\users\\emeris\\source\\repos\\cldv(activity1.2)\\cldv(activity1.2)\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|solutionrelative:cldv(activity1.2)\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|c:\\users\\emeris\\source\\repos\\cldv(activity1.2)\\cldv(activity1.2)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|solutionrelative:cldv(activity1.2)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|c:\\users\\emeris\\source\\repos\\cldv(activity1.2)\\cldv(activity1.2)\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|solutionrelative:cldv(activity1.2)\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|c:\\users\\emeris\\source\\repos\\cldv(activity1.2)\\cldv(activity1.2)\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F0F5DEE4-572D-DA6D-6CBF-3BAB9328884A}|CLDV(Activity1.2)\\CLDV(Activity1.2).csproj|solutionrelative:cldv(activity1.2)\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "CLDV(Activity1.2)\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\Models\\Student.cs",
+              "RelativeToolTip": "CLDV(Activity1.2)\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T08:26:14.853Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CLDV(Activity1.2)\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CLDV(Activity1.2)\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-27T09:10:40.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "CLDV(Activity1.2)\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "CLDV(Activity1.2)\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAABEAAAAAsJmZmZnxvxYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T08:58:20.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "CLDV(Activity1.2)\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "CLDV(Activity1.2)\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T08:29:03.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\Program.cs",
+              "RelativeDocumentMoniker": "CLDV(Activity1.2)\\Program.cs",
+              "ToolTip": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\Program.cs",
+              "RelativeToolTip": "CLDV(Activity1.2)\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T08:56:37.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\appsettings.json",
+              "RelativeDocumentMoniker": "CLDV(Activity1.2)\\appsettings.json",
+              "ToolTip": "C:\\Users\\emeris\\source\\repos\\CLDV(Activity1.2)\\CLDV(Activity1.2)\\appsettings.json",
+              "RelativeToolTip": "CLDV(Activity1.2)\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-21T09:48:11.578Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
