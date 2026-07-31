@@ -7,6 +7,7 @@ namespace CLDV_Activity1._2_.Controllers
 {
     public class StudentController : Controller
     {
+    // https://learn.microsoft.com/en-us/dotnet/api/overview/azure/data.tables-readme?view=azure-dotnet&utm
         private readonly TableServiceClient _tableServiceClient;
 
         public StudentController(TableServiceClient tableServiceClient)
