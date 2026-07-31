@@ -19,6 +19,8 @@ namespace CLDV_Activity1._2_
             // initialize the azure table and Queue clients using the connetion string
             builder.Services.AddAzureClients(clientBuilder =>
             {
+                // https://learn.microsoft.com/en-us/dotnet/api/overview/azure/storage.queues-readme?utm
+                
                 clientBuilder.AddTableServiceClient(azureStorageConnectionString);
                 clientBuilder.AddQueueServiceClient(azureStorageConnectionString);
               
